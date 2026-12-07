@@ -1,42 +1,48 @@
-# Ariel Luján Giamportone
+<a href="https://arielgiamportone.github.io/en/">
+  <img src="assets/banner.webp" width="100%" alt="Ariel Luján Giamportone — Data, AI & Product · Fisheries Engineer. Twenty years, one story: from the sea to data, from data to software, and from software to public decisions. Career shown as a git history with the branches teaching-and-science, blue-economy, public-sector, software and ai-and-data."/>
+</a>
 
-**Data, AI & Product at Intervalor Data · AI & Software Engineer (Python, FastAPI, LLM, Azure) · Fisheries Engineer · Founder of [Pesqueros en IA](https://github.com/PesquerosEnIA)**
+<p align="center">
+  <a href="https://arielgiamportone.github.io/en/"><img src="https://img.shields.io/badge/Portfolio-arielgiamportone.github.io-22d3ee?style=for-the-badge&labelColor=0b1120" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/agiamportone/"><img src="https://img.shields.io/badge/LinkedIn-agiamportone-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1120" alt="LinkedIn"/></a>
+  <a href="https://orcid.org/0009-0000-1607-9743"><img src="https://img.shields.io/badge/ORCID-0009--0000--1607--9743-22d3ee?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0b1120" alt="ORCID"/></a>
+  <a href="https://www.researchgate.net/profile/Ariel-Lujan-Giamportone"><img src="https://img.shields.io/badge/ResearchGate-profile-22d3ee?style=for-the-badge&logo=researchgate&logoColor=white&labelColor=0b1120" alt="ResearchGate"/></a>
+  <a href="https://www.youtube.com/@agiamportone"><img src="https://img.shields.io/badge/YouTube-@agiamportone-22d3ee?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0b1120" alt="YouTube"/></a>
+</p>
 
-I build data and AI software for asset management and the public sector, and I apply data science to fisheries engineering. I teach at the Universidad Tecnológica Nacional (UTN) and lead an open community that brings AI to the fishing sector.
+**Data, AI & Product at Intervalor Data · AI & Software Engineer (Python, FastAPI, LLM, Azure) · Fisheries Engineer · Founder of [Pesqueros en IA](https://github.com/PesquerosEnIA).**
+I build data and AI software for asset management and the public sector, apply data science to fisheries engineering, and teach at the Universidad Tecnológica Nacional (UTN).
 
 *Ingeniero Pesquero y desarrollador de software de datos e IA. Docente de la UTN y fundador de la comunidad Pesqueros en IA.*
 
-🌐 **Portfolio:** [arielgiamportone.github.io](https://arielgiamportone.github.io/) · 🆔 [ORCID 0009-0000-1607-9743](https://orcid.org/0009-0000-1607-9743)
+### Which profile would you like to see?
 
-## 🐟 Fisheries engineering and research
+<p>
+  <a href="https://arielgiamportone.github.io/en/profiles/ai/"><img src="https://img.shields.io/badge/-AI_and_data_science-a78bfa?style=for-the-badge&labelColor=0b1120" alt="AI and data science"/></a>
+  <a href="https://arielgiamportone.github.io/en/profiles/software/"><img src="https://img.shields.io/badge/-AI--powered_software-60a5fa?style=for-the-badge&labelColor=0b1120" alt="AI-powered software"/></a>
+  <a href="https://arielgiamportone.github.io/en/profiles/public-sector/"><img src="https://img.shields.io/badge/-Public--sector_data-34d399?style=for-the-badge&labelColor=0b1120" alt="Public-sector data"/></a>
+  <a href="https://arielgiamportone.github.io/en/profiles/blue-economy/"><img src="https://img.shields.io/badge/-Blue_economy_and_fisheries-22d3ee?style=for-the-badge&labelColor=0b1120" alt="Blue economy and fisheries"/></a>
+</p>
 
-| Project | What it is |
-|---|---|
-| [trawl-design-lab](https://github.com/arielgiamportone/trawl-design-lab) | `trawlkit`: Python engine, web app and reproducible book to design and simulate bottom trawls (FAO A-3 model). [PyPI](https://pypi.org/project/trawlkit/) · [DOI 10.5281/zenodo.23657981](https://doi.org/10.5281/zenodo.23657981) |
-| [cfp-audit-intelligence](https://github.com/arielgiamportone/cfp-audit-intelligence) | Master's thesis: RAG and multi-provider LLM audit of the minutes of Argentina's Federal Fisheries Council, checked against INIDEP advice |
-| [fisheries-sustainability-mlops](https://github.com/arielgiamportone/fisheries-sustainability-mlops) | End-to-end MLOps with deep learning and Bayesian networks for fisheries sustainability |
+### Featured projects
 
-## 💼 Selected work at Intervalor Data
+<p align="center">
+  <a href="https://arielgiamportone.github.io/en/projects/trawlkit/"><img src="assets/card-trawlkit.webp" width="49%" alt="trawlkit · Trawl Design Lab: calculation engine for the design and sizing of trawl nets, an evolution of the FAO A-3 spreadsheet model, rebuilt as reproducible, tested software"/></a>
+  <a href="https://arielgiamportone.github.io/en/projects/cfp-audit-intelligence/"><img src="assets/card-cfp-audit-intelligence.webp" width="49%" alt="cfp-audit-intelligence: multi-LLM RAG platform for auditing the minutes of Argentina's Federal Fisheries Council. AI-generated cover illustration"/></a>
+</p>
+<p align="center">
+  <a href="https://arielgiamportone.github.io/en/projects/fisheries-sustainability-mlops/"><img src="assets/card-fisheries-sustainability-mlops.webp" width="49%" alt="fisheries-sustainability-mlops: end-to-end MLOps with deep learning and Bayesian networks for fisheries sustainability"/></a>
+  <a href="https://arielgiamportone.github.io/en/projects/pesqueros-en-ia/"><img src="assets/card-pesqueros-en-ia.webp" width="49%" alt="PesquerosEnIA open-source courses: data and AI literacy manual, deep learning and Bayesian networks course, and the university extension course Applied AI for Fisheries. AI-generated cover illustration"/></a>
+</p>
+<p align="center">
+  <a href="https://arielgiamportone.github.io/en/projects/multi-tenant-asset-register/"><img src="assets/card-multi-tenant-asset-register.webp" width="49%" alt="Clean-room case studies from Intervalor Data: multi-tenant asset register, field inspections dashboard and inspection photo archiver"/></a>
+  <a href="https://arielgiamportone.github.io/en/projects/paradox-db-py/"><img src="assets/card-paradox-db-py.webp" width="49%" alt="paradox-db-py: pure-Python reader and writer for Paradox tables, published on PyPI"/></a>
+</p>
 
-Each project is a case study plus a clean-room reimplementation of its key patterns. No client code or data.
+<sub>Repositories: [trawl-design-lab](https://github.com/arielgiamportone/trawl-design-lab) · [cfp-audit-intelligence](https://github.com/arielgiamportone/cfp-audit-intelligence) · [fisheries-sustainability-mlops](https://github.com/arielgiamportone/fisheries-sustainability-mlops) · [PesquerosEnIA](https://github.com/PesquerosEnIA) · [multi-tenant-asset-register](https://github.com/arielgiamportone/multi-tenant-asset-register) · [field-inspections-dashboard](https://github.com/arielgiamportone/field-inspections-dashboard) · [inspection-photo-archiver](https://github.com/arielgiamportone/inspection-photo-archiver) · [paradox-db-py](https://github.com/arielgiamportone/paradox-db-py) · [asset-identity-gs1](https://github.com/arielgiamportone/asset-identity-gs1) · [catastro-enrichment-es](https://github.com/arielgiamportone/catastro-enrichment-es) · [periodic-report-kit](https://github.com/arielgiamportone/periodic-report-kit) — [all projects →](https://arielgiamportone.github.io/en/projects/)</sub>
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [field-inspections-dashboard](https://github.com/arielgiamportone/field-inspections-dashboard) | Incremental pipeline over a third-party API, SSRF-guarded proxies, static dashboard with role-based builds, automated reports, CI-gated data | Python · pandas · Node.js · Azure SWA · Entra ID · GitHub Actions |
-| [inspection-photo-archiver](https://github.com/arielgiamportone/inspection-photo-archiver) | 24/7 photo-evidence archiver: non-destructive ledger, move-proof links, config-driven projects | Python · pandas · openpyxl · watchdog · Tkinter |
-| [multi-tenant-asset-register](https://github.com/arielgiamportone/multi-tenant-asset-register) | Legacy migration reconciled to the cent, explainable depreciation engine, one SQL codebase on SQLite and PostgreSQL (schema-per-tenant) | Python · FastAPI · PostgreSQL · SQLite · Docker |
+<a href="https://arielgiamportone.github.io/en/">
+  <img src="assets/stack.webp" width="100%" alt="Where I've worked: Intervalor Data, UTN Tierra del Fuego, CONICET, CADIC, Mainly Labs, Pesqueros en IA, Consejo Federal de Inversiones. What I work with: Python, PostgreSQL, SQLite, FastAPI, Pydantic, SQLAlchemy, Docker, GitHub Actions, Git, pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Jupyter, Streamlit, Plotly, MLflow, Ollama, Claude, htmx, Hugo, R, QGIS, Arduino, Espressif, PyPI, Zenodo"/>
+</a>
 
-**Open-source libraries:** [paradox-db-py](https://github.com/arielgiamportone/paradox-db-py) (Paradox .DB reader/writer) · [asset-identity-gs1](https://github.com/arielgiamportone/asset-identity-gs1) (GS1 GIAI, EPC and Digital Link) · [catastro-enrichment-es](https://github.com/arielgiamportone/catastro-enrichment-es) (Spanish cadastre enrichment) · [periodic-report-kit](https://github.com/arielgiamportone/periodic-report-kit) (branded Word/PDF/PPTX reports)
-
-## 🎓 Teaching and community
-
-- [Pesqueros en IA](https://github.com/PesquerosEnIA): open courses on data science and AI for the fishing sector · [YouTube](https://www.youtube.com/@pesquerosenIA)
-- Research and development with the QA3DS group at UTN FRTDF · [qa3ds.github.io](https://qa3ds.github.io/)
-
-## 🛠️ Stack
-
-Python · pandas · FastAPI · Streamlit · scikit-learn · PyTorch · LLM / RAG · PostgreSQL · SQLite · Docker · Azure · GitHub Actions
-
-## 📫 Connect
-
-[LinkedIn](https://www.linkedin.com/in/agiamportone/) · [ResearchGate](https://www.researchgate.net/profile/Ariel-Lujan-Giamportone) · [ORCID](https://orcid.org/0009-0000-1607-9743) · [YouTube](https://www.youtube.com/@agiamportone)
+<p align="center"><sub>Visuals taken from <a href="https://arielgiamportone.github.io/en/">arielgiamportone.github.io</a>. Covers marked “AI-generated illustration” were made with AI.</sub></p>
