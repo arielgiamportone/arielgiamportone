@@ -41,6 +41,33 @@ I build data and AI software for asset management and the public sector, apply d
 
 <sub>Repositories: [trawl-design-lab](https://github.com/arielgiamportone/trawl-design-lab) · [cfp-audit-intelligence](https://github.com/arielgiamportone/cfp-audit-intelligence) · [fisheries-sustainability-mlops](https://github.com/arielgiamportone/fisheries-sustainability-mlops) · [PesquerosEnIA](https://github.com/PesquerosEnIA) · [multi-tenant-asset-register](https://github.com/arielgiamportone/multi-tenant-asset-register) · [field-inspections-dashboard](https://github.com/arielgiamportone/field-inspections-dashboard) · [inspection-photo-archiver](https://github.com/arielgiamportone/inspection-photo-archiver) · [paradox-db-py](https://github.com/arielgiamportone/paradox-db-py) · [asset-identity-gs1](https://github.com/arielgiamportone/asset-identity-gs1) · [catastro-enrichment-es](https://github.com/arielgiamportone/catastro-enrichment-es) · [periodic-report-kit](https://github.com/arielgiamportone/periodic-report-kit) — [all projects →](https://arielgiamportone.github.io/en/projects/)</sub>
 
+### Earlier work
+
+<details>
+<summary><b>Learning projects 2023–2025</b> (13 repos from bootcamps and self-study: data analysis, ML, scraping and small apps)</summary>
+
+<br>
+
+| Year | Repository | What it is |
+|---|---|---|
+| 2023 | [Analisis_del_mercado_salarios_Ciencia_de_Datos_2023](https://github.com/arielgiamportone/Analisis_del_mercado_salarios_Ciencia_de_Datos_2023) | Data science salaries market analysis 2023 |
+| 2023 | [Data_Base_Management](https://github.com/arielgiamportone/Data_Base_Management) | Connecting MySQL to Python |
+| 2023 | [educational_Amazon_web_scraping_for_Data_Collection](https://github.com/arielgiamportone/educational_Amazon_web_scraping_for_Data_Collection) | Educational Amazon scraper with Dash |
+| 2023 | [Web_Scraping_estructura_de_datos_en_html_R-D](https://github.com/arielgiamportone/Web_Scraping_estructura_de_datos_en_html_R-D) | Web scraping and HTML structure with BeautifulSoup (IMDb example) |
+| 2024 | [Analisis_AirBnB_en_Buenos-Aires](https://github.com/arielgiamportone/Analisis_AirBnB_en_Buenos-Aires) | Airbnb in Buenos Aires: listings, prices and safety |
+| 2024 | [Machine_Learning_for_Sales_and_operations_Planning](https://github.com/arielgiamportone/Machine_Learning_for_Sales_and_operations_Planning) | Machine learning for sales and operations planning (S&OP) |
+| 2024 | [Mujeres-y-Ni-os-primeros_El-Titanic](https://github.com/arielgiamportone/Mujeres-y-Ni-os-primeros_El-Titanic) | 'Women and children first': the Titanic through data |
+| 2024 | [Sheldon_Creacion_Asistente_IA_API_OpenAI](https://github.com/arielgiamportone/Sheldon_Creacion_Asistente_IA_API_OpenAI) | 'Sheldon': a personal assistant with the OpenAI API |
+| 2024 | [University_SGCI_AUDIT_AICU_Continuos_improvement](https://github.com/arielgiamportone/University_SGCI_AUDIT_AICU_Continuos_improvement) | Quality dashboard for Fishing Engineering degrees (AUDIT/AICU) |
+| 2024 | [Wandb_GradientBoostingClassifier_wine](https://github.com/arielgiamportone/Wandb_GradientBoostingClassifier_wine) | Gradient boosting hyperparameter tuning on the Wine dataset with Weights & Biases |
+| 2025 | [HEIC_Converter](https://github.com/arielgiamportone/HEIC_Converter) | HEIC to JPG/PNG converter |
+| 2025 | [luluka-scraper-educativo](https://github.com/arielgiamportone/luluka-scraper-educativo) | Educational web scraper for an online building-supplies shop |
+| 2025 | [Repo_phone_finder](https://github.com/arielgiamportone/Repo_phone_finder) | Parking phone finder (Spain) |
+
+<sub>Kept as a record of how I learned. Each one has a short bilingual README with what it does, its results and its limits.</sub>
+
+</details>
+
 <a href="https://arielgiamportone.github.io/en/">
   <img src="assets/stack.webp" width="100%" alt="Where I've worked: Intervalor Data, UTN Tierra del Fuego, CONICET, CADIC, Mainly Labs, Pesqueros en IA, Consejo Federal de Inversiones. What I work with: Python, PostgreSQL, SQLite, FastAPI, Pydantic, SQLAlchemy, Docker, GitHub Actions, Git, pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Jupyter, Streamlit, Plotly, MLflow, Ollama, Claude, htmx, Hugo, R, QGIS, Arduino, Espressif, PyPI, Zenodo"/>
 </a>
